@@ -1,4 +1,4 @@
-# hello! i'm kaylyn/soroban
+# hey im kaylyn!
 `
 https://www.kaylyn.top
 `
