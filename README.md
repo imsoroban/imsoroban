@@ -1,4 +1,4 @@
-## hello! i'n kaylyn
+## hello! i'm kaylyn
 
 ```
 https://www.kaylyn.top
